@@ -1,0 +1,62 @@
+/* Calendrier de l'Avent - thème HIVER (correction de l'étape 3) */
+body {
+    font-family: system-ui, Arial, sans-serif;
+    background: #1e3a5f;
+    color: #ffffff;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.sous-titre {
+    margin-top: 0;
+    opacity: 0.85;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.case {
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+}
+
+.numero {
+    font-size: 1.6em;
+    font-weight: bold;
+}
+
+.ouverte {
+    background: #ffffff;
+    color: #7a1f2b;
+    border: 3px solid #d4af37;
+}
+
+.fermee {
+    background: #5b7c99;
+    border: 3px solid #47617a;
+}
+
+.cadenas {
+    font-size: 1.8em;
+    margin: 8px 0 0 0;
+}
+
+.message {
+    font-size: 0.75em;
+    margin: 6px 0 0 0;
+}

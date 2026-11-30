@@ -1,0 +1,5 @@
+# Fichiers locaux à ne pas versionner
+.DS_Store
+Thumbs.db
+*.log
+.vscode/

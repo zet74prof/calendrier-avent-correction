@@ -1,0 +1,28 @@
+<?php
+// Messages cachés derrière chaque case du calendrier (version complétée)
+$messages = [
+    1  => 'Joyeux 1er décembre !',
+    2  => 'Un chocolat chaud en attendant le Père Noël.',
+    3  => 'Le saviez-vous ? L'Avent vient du latin « adventus » : l'arrivée.',
+    4  => 'Premier dimanche de l'Avent : la première bougie est allumée.',
+    5  => 'Les rennes du Père Noël ont tous un nom, sauf... à vous de le retrouver !',
+    6  => 'Saint Nicolas passe ce soir dans certaines régions.',
+    7  => 'Température idéale pour un bon film sous la couette.',
+    8  => 'Aujourd'hui, offrez un sourire à quelqu'un.',
+    9  => 'Savez-vous planter les choux à la mode de chez nous ?',
+    10 => 'Plus que deux semaines avant Noël !',
+    11 => 'Un sapin naturel, c'est bon pour la planète... et pour l'odeur.',
+    12 => 'Pensez à préparer les timbres pour les cartes de vœux.',
+    13 => 'Vendredi 13 en décembre : journée à double bonus.',
+    14 => 'Deuxième dimanche de l'Avent : deuxième bougie.',
+    15 => 'C'est bientôt les vacances... un dernier effort !',
+    16 => 'Le Père Noël a vérifié sa liste deux fois.',
+    17 => 'Offrez un livre : c'est un cadeau qu'on ouvre plusieurs fois.',
+    18 => 'La guirlande qui clignote, c'est la classe internationale.',
+    19 => 'Une bûche de Noël, ça se mérite.',
+    20 => 'Il ne reste que 4 nuits au Père Noël pour s'entraîner.',
+    21 => 'C'est le solstice d'hiver : les jours recommencent à s'allonger.',
+    22 => 'Derniers préparatifs : le tronc est prêt pour la bûche.',
+    23 => 'Demain, c'est la grande nuit. Chaussettes prêtes ?',
+    24 => 'Joyeux Noël à tous ! 🎄🎁',
+];
